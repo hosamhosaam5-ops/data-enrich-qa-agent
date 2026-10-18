@@ -1,4 +1,4 @@
-openapi: 3.0.3
+openapi: 3.0.2
 info:
   title: EnrichIQ
   version: 1.0.0
@@ -15,6 +15,7 @@ info:
     data independently before use.
   x-category: Data
   x-website: https://github.com/hosamhosaam5-ops/data-enrich-qa-agent
+  x-public: false
 servers:
   - url: https://data-enrich-qa-agent.hosamhosaam5.workers.dev
     description: Current Cloudflare Worker origin (for provider testing only)
